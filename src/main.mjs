@@ -98,9 +98,14 @@ async function handleVote() {
   }
 
   await gh.addLabels(issue.number, ['vote', `round-${round.id}`, `item-${decision.itemId}`]);
-  const result = tally(votesFromIssues(await gh.issuesWithLabel(`round-${round.id}`), round), round.items);
-  const row = result.rows.find((r) => r.item.id === decision.itemId);
+  // The label search lags a few seconds behind the labels we just set, so the
+  // vote being handled is added explicitly. tally() keeps one vote per login,
+  // so it is never counted twice.
   const login = issue.user?.login;
+  const votes = votesFromIssues(await gh.issuesWithLabel(`round-${round.id}`), round);
+  if (isLogin(login)) votes.push({ login, itemId: decision.itemId, at: issue.created_at });
+  const result = tally(votes, round.items);
+  const row = result.rows.find((r) => r.item.id === decision.itemId);
   await gh.comment(issue.number, fill(profile.bot.accepted, {
     login: isLogin(login) ? login : 'there',
     item: row?.item[profile.lang] ?? decision.itemId,

@@ -26,6 +26,11 @@ test('ties keep the content order, and the empty state has no last vote', () => 
   assert.equal(empty.last, null);
 });
 
+test('the same vote seen twice (search result + current issue) counts once', () => {
+  const vote = { login: 'mona', itemId: 'a', at: '2026-12-01T00:00:00Z' };
+  assert.equal(tally([vote, { ...vote }], items).rows[0].count, 1);
+});
+
 test('two votes in the same second are both counted', () => {
   const at = '2026-12-01T00:00:00Z';
   const result = tally([{ login: 'x', itemId: 'a', at }, { login: 'y', itemId: 'a', at }], items);
