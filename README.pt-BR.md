@@ -51,13 +51,13 @@ O vencedor de cada rodada vai pro Agora do [roadmap](https://fuzoo.top/roadmap.h
 
 **Rodada 1** · fecha em 31 dez
 
-- [**Copiar horário nos fusos**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=voto%3A+fuzoo-copy&body=%C3%89+s%C3%B3+apertar+Submit.+Um+bot+conta+o+voto+e+fecha+a+issue+em+poucos+segundos.)
-- [**Consultar um horário futuro**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=voto%3A+fuzoo-future&body=%C3%89+s%C3%B3+apertar+Submit.+Um+bot+conta+o+voto+e+fecha+a+issue+em+poucos+segundos.)
-- [**Aviso de mudança de fuso**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=voto%3A+fuzoo-offset-alert&body=%C3%89+s%C3%B3+apertar+Submit.+Um+bot+conta+o+voto+e+fecha+a+issue+em+poucos+segundos.)
-- [**Notarizado pela Apple**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=voto%3A+fuzoo-notarized&body=%C3%89+s%C3%B3+apertar+Submit.+Um+bot+conta+o+voto+e+fecha+a+issue+em+poucos+segundos.)
-- [**Converter digitando**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=voto%3A+fuzoo-type-convert&body=%C3%89+s%C3%B3+apertar+Submit.+Um+bot+conta+o+voto+e+fecha+a+issue+em+poucos+segundos.)
+1. [**Notarizado pela Apple**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=voto%3A+fuzoo-notarized&body=%C3%89+s%C3%B3+apertar+Submit.+Um+bot+conta+o+voto+e+fecha+a+issue+em+poucos+segundos.) · 1 voto
+2. [**Copiar horário nos fusos**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=voto%3A+fuzoo-copy&body=%C3%89+s%C3%B3+apertar+Submit.+Um+bot+conta+o+voto+e+fecha+a+issue+em+poucos+segundos.) · 0 votos
+3. [**Consultar um horário futuro**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=voto%3A+fuzoo-future&body=%C3%89+s%C3%B3+apertar+Submit.+Um+bot+conta+o+voto+e+fecha+a+issue+em+poucos+segundos.) · 0 votos
+4. [**Aviso de mudança de fuso**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=voto%3A+fuzoo-offset-alert&body=%C3%89+s%C3%B3+apertar+Submit.+Um+bot+conta+o+voto+e+fecha+a+issue+em+poucos+segundos.) · 0 votos
+5. [**Converter digitando**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=voto%3A+fuzoo-type-convert&body=%C3%89+s%C3%B3+apertar+Submit.+Um+bot+conta+o+voto+e+fecha+a+issue+em+poucos+segundos.) · 0 votos
 
-_Ninguém votou ainda. O primeiro voto decide sozinho._
+_Último voto: @oisergiofelix, 7 dez._
 
 <sub>Clique pra votar e dê Submit na issue pronta. Um voto por rodada.</sub>
 

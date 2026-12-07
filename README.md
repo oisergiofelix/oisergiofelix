@@ -51,13 +51,13 @@ Started as a young apprentice and got hired to run the infrastructure of a publi
 
 **Round 1** · closes Dec 31
 
-- [**Copy time in all zones**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=vote%3A+fuzoo-copy&body=Just+hit+Submit.+A+bot+counts+this+vote+and+closes+the+issue+in+a+few+seconds.)
-- [**Check a future time**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=vote%3A+fuzoo-future&body=Just+hit+Submit.+A+bot+counts+this+vote+and+closes+the+issue+in+a+few+seconds.)
-- [**Offset change alert**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=vote%3A+fuzoo-offset-alert&body=Just+hit+Submit.+A+bot+counts+this+vote+and+closes+the+issue+in+a+few+seconds.)
-- [**Notarized by Apple**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=vote%3A+fuzoo-notarized&body=Just+hit+Submit.+A+bot+counts+this+vote+and+closes+the+issue+in+a+few+seconds.)
-- [**Type to convert**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=vote%3A+fuzoo-type-convert&body=Just+hit+Submit.+A+bot+counts+this+vote+and+closes+the+issue+in+a+few+seconds.)
+1. [**Notarized by Apple**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=vote%3A+fuzoo-notarized&body=Just+hit+Submit.+A+bot+counts+this+vote+and+closes+the+issue+in+a+few+seconds.) · 1 vote
+2. [**Copy time in all zones**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=vote%3A+fuzoo-copy&body=Just+hit+Submit.+A+bot+counts+this+vote+and+closes+the+issue+in+a+few+seconds.) · 0 votes
+3. [**Check a future time**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=vote%3A+fuzoo-future&body=Just+hit+Submit.+A+bot+counts+this+vote+and+closes+the+issue+in+a+few+seconds.) · 0 votes
+4. [**Offset change alert**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=vote%3A+fuzoo-offset-alert&body=Just+hit+Submit.+A+bot+counts+this+vote+and+closes+the+issue+in+a+few+seconds.) · 0 votes
+5. [**Type to convert**](https://github.com/oisergiofelix/oisergiofelix/issues/new?title=vote%3A+fuzoo-type-convert&body=Just+hit+Submit.+A+bot+counts+this+vote+and+closes+the+issue+in+a+few+seconds.) · 0 votes
 
-_No votes yet. The first one decides alone._
+_Last vote: @oisergiofelix, Dec 7._
 
 <sub>Click to vote, then hit Submit on the ready issue. One vote per round.</sub>
 
