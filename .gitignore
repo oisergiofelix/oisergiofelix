@@ -1,0 +1,10 @@
+# Documentos de trabalho e dados pessoais: nunca no repositório público
+ESCOPO.md
+ANALISE.md
+PLANO-LIMPEZA.md
+*.pdf
+.env*
+.DS_Store
+node_modules/
+.claude/
+.preview/

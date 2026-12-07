@@ -1,0 +1,22 @@
+{
+  "name": "oisergiofelix",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "render": "node src/main.mjs render",
+    "render:mock": "node src/main.mjs render --fixture test/fixtures/votes.json",
+    "check": "node src/main.mjs check",
+    "test": "node --test test/",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3"
+  }
+}

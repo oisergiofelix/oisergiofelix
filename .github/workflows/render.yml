@@ -1,0 +1,47 @@
+# Recounts every vote from the issues and commits the READMEs if they changed.
+# Runs one at a time; a newer run replaces a pending one, which is safe because
+# each run recounts everything (no stored state).
+name: render
+
+on:
+  push:
+    branches: [main]
+    paths: [content/**, templates/**, src/**]
+  schedule:
+    - cron: '0 12 * * 1' # Mondays: closes finished rounds
+  workflow_dispatch:
+  workflow_call:
+
+permissions: {}
+
+jobs:
+  render:
+    # Job-level so it also applies when called from vote.yml.
+    concurrency:
+      group: render-profile
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+      issues: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts --omit=dev
+      - run: node src/main.mjs render
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: node src/main.mjs check
+      - name: Commit if changed
+        run: |
+          git add README.md README.pt-BR.md assets
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "chore: redraw profile"
+          git pull --rebase --quiet
+          git push

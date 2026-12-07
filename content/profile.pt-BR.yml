@@ -1,0 +1,88 @@
+lang: pt-BR
+readme: README.pt-BR.md
+other_lang:
+  label: English
+  href: README.md
+
+hero:
+  name: Sérgio Felix
+  bio:
+    - Ainda escrevo código, quase
+    - sempre pra testar uma ideia
+    - antes de ela virar roadmap.
+  alt: "Sérgio Felix. Ainda escrevo código, quase sempre pra testar uma ideia antes de ela virar roadmap."
+  columns: [Depois, Próximo, Agora]
+  card: uma ideia
+  stamp: testada
+
+intro: "Piloto de IA em empresa grande quase sempre funciona. O difícil é a segunda-feira seguinte. É aí que eu trabalho."
+
+changelog:
+  title: Changelog
+  more: Release notes completas
+  entries:
+    - version: v6.0
+      year: 2026
+      place: acaso
+      line: Product Builder. IA feita com quem vai usar.
+      notes: Lidero o squad e construo com engenharia e dados, em cima do que a empresa já tem. Hoje atendo uma empresa de bens de consumo listada e um grupo de educação.
+    - version: v5.0
+      year: 2025
+      place: Nivo
+      line: Fundador, sem investimento. IA no lugar do time, R$ 90 mil/mês de GMV.
+      notes: Turismo de natureza em Mato Grosso do Sul. Construí catálogo, checkout e pagamento com desenvolvimento assistido por IA, e eu mesmo vendia e implantava nos operadores. 30 clientes ativos.
+    - version: v4.0
+      year: 2022
+      place: Adminer
+      line: Senior PM, depois Product & Tech Lead de 27 pessoas.
+      notes: Engenharia, design, qualidade e Growth. IA generativa e n8n na rotina do time cortaram até metade do tempo pra validar uma iniciativa nova. Infoprodutores viraram cerca de 30% da base.
+    - version: v3.0
+      year: 2021
+      place: ANYMARKET
+      line: Categorização preditiva de produtos em produção.
+      notes: Catálogo e onboarding de sellers no Mercado Livre, na Amazon e na Shopee. O modelo tirou trabalho manual dos sellers.
+    - version: v2.0
+      year: 2019
+      place: Before
+      line: Migrei o ERP de 600+ lojas TIM, quase sempre em campo.
+      notes: Lojas próprias e revendas em vários estados. Eu via como cada uma trabalhava e ajustava o produto pra migração não parar a operação. Meu primeiro projeto grande de adoção.
+    - version: v1.0
+      year: 2018
+      place: Jera
+      line: Primeiros MVPs, como o app de treino da Growth Supplements.
+      notes: Software house onde aprendi a tirar produto do zero. Escopo de MVP e lançamentos em áreas bem diferentes.
+    - version: v0.1
+      year: 2016
+      place: Digix
+      line: Aprendiz no suporte de TI, 140 máquinas do setor público.
+      notes: Comecei como jovem aprendiz e fui efetivado pra cuidar da infraestrutura de um cliente do setor público, com uns 140 computadores e servidores.
+
+game:
+  title: Priorize o backlog do fuzoo
+  intro: "O vencedor de cada rodada vai pro Agora do [roadmap]({roadmap}) do [fuzoo](https://fuzoo.top), meu relógio de fusos."
+  round: "**Rodada {id}** · fecha em {date}"
+  votes_one: "{n} voto"
+  votes_other: "{n} votos"
+  empty: Ninguém votou ainda. O primeiro voto decide sozinho.
+  last_vote: "Último voto: @{login}, {date}."
+  closed: "A rodada {id} fechou. **{item}** venceu com {votes} e vai pro Agora."
+  closed_empty: "A rodada {id} fechou sem votos."
+  rules: Clique pra votar e dê Submit na issue pronta. Um voto por rodada.
+  issue_body: É só apertar Submit. Um bot conta o voto e fecha a issue em poucos segundos.
+
+bot:
+  accepted: "Contado, @{login}. **{item}** está em {rank}º com {votes}. O perfil atualiza em cerca de 1 minuto."
+  unknown: "Não consegui ler esse voto. Os links do [perfil]({profile}) já preenchem tudo pra você."
+  closed: "Essa rodada já fechou. A próxima abre em breve no [perfil]({profile})."
+
+known_issues:
+  title: Known issues
+  items:
+    - Acha que código ficou barato. Até olhar o microbolso.
+    - Ainda gela com um “Bom dia. Como estamos com isso?” às 7h03.
+
+links:
+  - label: LinkedIn
+    href: https://www.linkedin.com/in/oisergiofelix
+  - label: fuzoo.top
+    href: https://fuzoo.top

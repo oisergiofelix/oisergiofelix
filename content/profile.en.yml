@@ -1,0 +1,88 @@
+lang: en
+readme: README.md
+other_lang:
+  label: Português
+  href: README.pt-BR.md
+
+hero:
+  name: Sérgio Felix
+  bio:
+    - I still write code, mostly
+    - to test an idea before it
+    - becomes a roadmap item.
+  alt: "Sérgio Felix. I still write code, mostly to test an idea before it becomes a roadmap item."
+  columns: [Later, Next, Now]
+  card: an idea
+  stamp: tested
+
+intro: "AI pilots in big companies usually work. The hard part is the Monday after. That's where I work."
+
+changelog:
+  title: Changelog
+  more: Full release notes
+  entries:
+    - version: v6.0
+      year: 2026
+      place: acaso
+      line: Product Builder. AI built with the teams who use it.
+      notes: I lead a squad and build with engineering and data, on top of what the company already has. Today that means a listed consumer goods company and an education group.
+    - version: v5.0
+      year: 2025
+      place: Nivo
+      line: Founder, no funding. AI instead of a team, R$90k GMV/month.
+      notes: Nature tourism in Mato Grosso do Sul. I built catalog, checkout and payments with AI-assisted development, then sold and onboarded every operator myself. 30 active clients.
+    - version: v4.0
+      year: 2022
+      place: Adminer
+      line: Senior PM, then Product & Tech Lead of 27 people.
+      notes: Engineering, design, QA and Growth. Gen AI and n8n in the team's routine cut the time to validate a new initiative by up to half. Info-product sellers grew to about 30% of the base.
+    - version: v3.0
+      year: 2021
+      place: ANYMARKET
+      line: Predictive product categorization in production.
+      notes: Catalog and onboarding for sellers on Mercado Livre, Amazon and Shopee. The model took manual work off sellers' hands.
+    - version: v2.0
+      year: 2019
+      place: Before
+      line: Moved the ERP of 600+ TIM stores, mostly on site.
+      notes: Own stores and resellers in several states. I watched how each one worked and adjusted the product so the migration wouldn't stop the operation. My first big adoption project.
+    - version: v1.0
+      year: 2018
+      place: Jera
+      line: First MVPs, including Growth Supplements' training app.
+      notes: A software house where I learned to take a product from zero. MVP scope and launches in very different domains.
+    - version: v0.1
+      year: 2016
+      place: Digix
+      line: IT support apprentice. 140 public-sector machines.
+      notes: Started as a young apprentice and got hired to run the infrastructure of a public-sector client, around 140 computers and servers.
+
+game:
+  title: Prioritize fuzoo's backlog
+  intro: "[fuzoo](https://fuzoo.top) is my menu bar clock for working across time zones. Round winners move to Now on its [roadmap]({roadmap})."
+  round: "**Round {id}** · closes {date}"
+  votes_one: "{n} vote"
+  votes_other: "{n} votes"
+  empty: No votes yet. The first one decides alone.
+  last_vote: "Last vote: @{login}, {date}."
+  closed: "Round {id} is closed. **{item}** won with {votes} and moves to Now."
+  closed_empty: "Round {id} closed without votes."
+  rules: Click to vote, then hit Submit on the ready issue. One vote per round.
+  issue_body: Just hit Submit. A bot counts this vote and closes the issue in a few seconds.
+
+bot:
+  accepted: "Counted, @{login}. **{item}** is #{rank} with {votes}. The profile updates in about a minute."
+  unknown: "I couldn't read this vote. The links on the [profile]({profile}) fill everything in for you."
+  closed: "This round is already closed. The next one opens soon on the [profile]({profile})."
+
+known_issues:
+  title: Known issues
+  items:
+    - Agrees code got cheap. Disagrees whenever the AI bill arrives.
+    - Still flinches at 7:03 AM “Good morning, any updates?”
+
+links:
+  - label: LinkedIn
+    href: https://www.linkedin.com/in/oisergiofelix
+  - label: fuzoo.top
+    href: https://fuzoo.top

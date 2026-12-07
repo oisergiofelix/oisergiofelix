@@ -1,0 +1,8 @@
+[
+  { "login": "octocat", "itemId": "fuzoo-future", "at": "2026-12-01T12:00:00Z" },
+  { "login": "mona", "itemId": "fuzoo-copy", "at": "2026-12-02T09:30:00Z" },
+  { "login": "hubot", "itemId": "fuzoo-copy", "at": "2026-12-03T18:10:00Z" },
+  { "login": "octocat", "itemId": "fuzoo-copy", "at": "2026-12-05T08:00:00Z" },
+  { "login": "codercat", "itemId": "fuzoo-notarized", "at": "2026-12-06T21:45:00Z" },
+  { "login": "Mona", "itemId": "fuzoo-future", "at": "2026-12-07T07:03:00Z" }
+]

@@ -1,0 +1,28 @@
+# Rodadas do jogo "Priorize o backlog".
+# Os IDs dos itens são estáveis: viram rótulos (item-<id>) nas issues de voto.
+# A ordem dos itens é o desempate e a ordem do estado vazio.
+
+repo: oisergiofelix/oisergiofelix
+current: 1
+
+rounds:
+  - id: 1
+    product: fuzoo
+    roadmap: https://fuzoo.top/roadmap.html
+    closes: "2026-12-31T23:59:00-04:00"
+    items:
+      - id: fuzoo-copy
+        en: Copy time in all zones
+        pt-BR: Copiar horário nos fusos
+      - id: fuzoo-future
+        en: Check a future time
+        pt-BR: Consultar um horário futuro
+      - id: fuzoo-offset-alert
+        en: Offset change alert
+        pt-BR: Aviso de mudança de fuso
+      - id: fuzoo-notarized
+        en: Notarized by Apple
+        pt-BR: Notarizado pela Apple
+      - id: fuzoo-type-convert
+        en: Type to convert
+        pt-BR: Converter digitando
